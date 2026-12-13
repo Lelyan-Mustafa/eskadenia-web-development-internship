@@ -1,4 +1,4 @@
-# 💻 Eskadenia Web Development Internship
+# 💻 eskadenia web development internship
 
 <p align="center">
 
