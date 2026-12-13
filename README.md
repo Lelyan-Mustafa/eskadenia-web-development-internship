@@ -67,7 +67,13 @@ Instead, this repository summarizes the technologies, concepts, and practical ex
 </p>
 
 ---
+## 🔗 Related Personal Project
 
+To demonstrate the same stack with publicly available source code, see my personal project:
+
+[Jam3iyah API](https://github.com/Lelyan-Mustafa/jam3iyah-api): ASP.NET Core Web API, EF Core, SQL Server, JWT, and unit tests.
+
+---
 ## 📌 Note
 
 The source code developed during the internship belongs to Eskadenia Software and is not publicly available.
